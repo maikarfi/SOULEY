@@ -2,9 +2,13 @@
   "extraKnownMarketplaces": {
     "ecc": {
       "source": { "source": "github", "repo": "affaan-m/ECC" }
+    },
+    "linkedin-agent-skill": {
+      "source": { "source": "github", "repo": "jakeschincariol/linkedin-agent-skill" }
     }
   },
   "enabledPlugins": {
-    "ecc@ecc": true
+    "ecc@ecc": true,
+    "linkedin-agent@linkedin-agent-skill": true
   }
 }
